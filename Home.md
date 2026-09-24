@@ -9,4 +9,4 @@ RiverFlow is native, resource-efficient, developer-focused file manager designed
 
 ### Community resources
 * [[Contributing guidelines]]
-* [Mastodon](https://mastodon.social/@riverflow)
+* [Mastodon](https://mastodon.social/@projectriverflow)
